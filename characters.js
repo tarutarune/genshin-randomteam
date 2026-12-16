@@ -1098,13 +1098,23 @@ const characters = [
     weapon: "片手剣",
     image: "images/Valeriy.png"
   },
+
        {
-    id: "Mytya",
-    name: "ミティア",
+    id: "Anastasia",
+    name: "アナスターシャ",
+    rarity: 5,
+    element: "氷",
+    weapon: "弓",
+    image: "images/Anastasia.PNG"
+  },
+
+     {
+    id: "Danica",
+    name: "ダニカ",
     rarity: 5,
     element: "雷",
-    weapon: "法器",
-    image: "images/Mytya.png"
+    weapon: "両手剣",
+    image: "images/Danica.PNG"
   }
   
 ];
